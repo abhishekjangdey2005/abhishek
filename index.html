@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mennonite Church Korba</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" xintegrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .hero-section {
+            background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('IMG20250413074809.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-gray-800">
+                <i class="fas fa-church mr-2 text-blue-600"></i>Mennonite Church Korba
+            </a>
+            <div class="hidden md:flex space-x-6 items-center">
+                <a href="#home" class="text-gray-600 hover:text-blue-600 transition duration-300">Home</a>
+                <a href="#about" class="text-gray-600 hover:text-blue-600 transition duration-300">About Us</a>
+                <a href="#gallery" class="text-gray-600 hover:text-blue-600 transition duration-300">Gallery</a>
+                <a href="#events" class="text-gray-600 hover:text-blue-600 transition duration-300">Events</a>
+                <a href="#sermons" class="text-gray-600 hover:text-blue-600 transition duration-300">Sermons</a>
+                <a href="#contact" class="bg-blue-600 text-white px-4 py-2 rounded-full hover:bg-blue-700 transition duration-300">Contact Us</a>
+            </div>
+            <div class="md:hidden">
+                <button id="mobile-menu-button" class="text-gray-800 focus:outline-none">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white">
+            <a href="#home" class="block py-2 px-4 text-sm text-gray-600 hover:bg-blue-50">Home</a>
+            <a href="#about" class="block py-2 px-4 text-sm text-gray-600 hover:bg-blue-50">About Us</a>
+            <a href="#gallery" class="block py-2 px-4 text-sm text-gray-600 hover:bg-blue-50">Gallery</a>
+            <a href="#events" class="block py-2 px-4 text-sm text-gray-600 hover:bg-blue-50">Events</a>
+            <a href="#sermons" class="block py-2 px-4 text-sm text-gray-600 hover:bg-blue-50">Sermons</a>
+            <a href="#contact" class="block py-2 px-4 text-sm bg-blue-600 text-white text-center rounded-b-lg hover:bg-blue-700">Contact Us</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section text-white h-[60vh] flex items-center justify-center text-center">
+        <div class="container mx-auto px-6">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4 animate-fade-in-down">Welcome to Mennonite Church Korba</h1>
+            <p class="text-lg md:text-xl mb-8 animate-fade-in-up">A place of faith, hope, and community. Join us in worship and fellowship.</p>
+            <a href="#about" class="bg-white text-blue-600 font-bold py-3 px-8 rounded-full hover:bg-gray-200 transition duration-300 animate-bounce">Learn More</a>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-2">About Our Church</h2>
+            <div class="w-24 h-1 bg-blue-600 mx-auto mb-8"></div>
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <img src="IMG20250418164740.jpg" alt="Church Building" class="rounded-lg shadow-xl w-full">
+                </div>
+                <div class="md:w-1/2 text-center md:text-left">
+                    <h3 class="text-2xl font-semibold text-gray-700 mb-4">Rooted in Faith, Growing in Love</h3>
+                    <p class="text-gray-600 leading-relaxed mb-4">
+                        Mennonite Church Korba is a vibrant community dedicated to sharing the love of Christ. Our history is rich with moments of faith, and our mission is to serve our community with open hearts and hands. We believe in creating a welcoming environment for all to worship and grow in their spiritual journey.
+                    </p>
+                    <p class="text-gray-600 leading-relaxed">
+                        Our services are a blend of traditional hymns and contemporary worship, with messages that are relevant to everyday life. We are actively involved in community outreach and support various local missions.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-2">Our Moments</h2>
+            <div class="w-24 h-1 bg-blue-600 mx-auto mb-12"></div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                    <img src="DSC06619.jpg" alt="Church Event 1" class="transform group-hover:scale-110 transition duration-500 ease-in-out w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-500">
+                        <p class="text-white text-lg font-bold">Youth Fellowship</p>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                    <img src="IMG-20250501-WA0001.jpg" alt="Church Event 2" class="transform group-hover:scale-110 transition duration-500 ease-in-out w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-500">
+                        <p class="text-white text-lg font-bold">Community Celebration</p>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                    <img src="IMG20241231204611.jpg" alt="Church Christmas" class="transform group-hover:scale-110 transition duration-500 ease-in-out w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-500">
+                        <p class="text-white text-lg font-bold">Christmas Celebration</p>
+                    </div>
+                </div>
+                 <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                    <img src="IMG20250413074809.jpg" alt="Church Palm Sunday" class="transform group-hover:scale-110 transition duration-500 ease-in-out w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-500">
+                        <p class="text-white text-lg font-bold">Palm Sunday</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-2">Upcoming Events</h2>
+            <div class="w-24 h-1 bg-blue-600 mx-auto mb-12"></div>
+            <div class="space-y-8">
+                <div class="bg-gray-50 rounded-lg shadow-lg p-6 flex flex-col md:flex-row items-center gap-6 hover:shadow-xl transition-shadow duration-300">
+                    <div class="bg-blue-600 text-white rounded-lg p-4 text-center w-32">
+                        <p class="text-5xl font-bold">28</p>
+                        <p class="text-lg">SEP</p>
+                    </div>
+                    <div class="text-center md:text-left">
+                        <h3 class="text-xl font-semibold text-gray-800">Sunday Worship Service</h3>
+                        <p class="text-gray-600"><i class="fas fa-clock mr-2"></i>9:00 AM - 11:00 AM</p>
+                        <p class="text-gray-600"><i class="fas fa-map-marker-alt mr-2"></i>Mennonite Church Korba</p>
+                    </div>
+                    <div class="md:ml-auto">
+                        <a href="#" class="bg-blue-100 text-blue-800 font-semibold px-6 py-2 rounded-full hover:bg-blue-200 transition duration-300">Join Us</a>
+                    </div>
+                </div>
+                 <div class="bg-gray-50 rounded-lg shadow-lg p-6 flex flex-col md:flex-row items-center gap-6 hover:shadow-xl transition-shadow duration-300">
+                    <div class="bg-blue-600 text-white rounded-lg p-4 text-center w-32">
+                        <p class="text-5xl font-bold">02</p>
+                        <p class="text-lg">OCT</p>
+                    </div>
+                    <div class="text-center md:text-left">
+                        <h3 class="text-xl font-semibold text-gray-800">Youth Bible Study</h3>
+                        <p class="text-gray-600"><i class="fas fa-clock mr-2"></i>8:00 AM - 6:30 PM</p>
+                        <p class="text-gray-600"><i class="fas fa-map-marker-alt mr-2"></i>Church Hall</p>
+                    </div>
+                     <div class="md:ml-auto">
+                        <a href="#" class="bg-blue-100 text-blue-800 font-semibold px-6 py-2 rounded-full hover:bg-blue-200 transition duration-300">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- YouTube Video Section -->
+    <section id="sermons" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold text-gray-800 mb-2">Watch Our Latest Sermon</h2>
+            <div class="w-24 h-1 bg-blue-600 mx-auto mb-12"></div>
+            <div class="max-w-4xl mx-auto">
+                <div class="relative shadow-xl rounded-lg overflow-hidden" style="padding-top: 56.25%;"> <!-- 16:9 Aspect Ratio -->
+                    <iframe 
+                        class="absolute top-0 left-0 w-full h-full" 
+                        src="https://www.youtube.com/embed/rduY9Joz2Pk?si=Zuml9-eqmaD2w4nB"
+                        title="YouTube video player" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-2">Get In Touch</h2>
+             <div class="w-24 h-1 bg-blue-600 mx-auto mb-12"></div>
+            <div class="max-w-4xl mx-auto bg-gray-50 rounded-lg shadow-xl p-8 md:p-12">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-center">
+                    <div class="space-y-4">
+                        <i class="fas fa-map-marked-alt text-4xl text-blue-600"></i>
+                        <h3 class="text-xl font-semibold">Our Address</h3>
+                        <p class="text-gray-600">Mennonite Church, Mission Road, Korba, Chhattisgarh 495677, India</p>
+                    </div>
+                    <div class="space-y-4">
+                        <i class="fas fa-phone-alt text-4xl text-blue-600"></i>
+                        <h3 class="text-xl font-semibold">Contact Us</h3>
+                        <p class="text-gray-600">Phone: +91 123 456 7890</p>
+                        <p class="text-gray-600">Email: contact@mennonitekorba.org</p>
+                    </div>
+                </div>
+                <div class="mt-12">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3707.039615292419!2d82.69085851494411!3d22.35249488529598!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a275b6343564e9f%3A0x6b4f7a77f0a6d595!2sMennonite%20Church!5e0!3m2!1sen!2sin!4v1678886432123!5m2!1sen!2sin" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="rounded-lg"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+            <div class="flex justify-center space-x-6 mb-4">
+                <a href="https://www.facebook.com/groups/1232583467080564/?ref=share&mibextid=NSMWBT" target="_blank" class="text-gray-400 hover:text-white transition duration-300"><i class="fab fa-facebook-f text-2xl"></i></a>
+                <a href="https://youtube.com/@jainendranathraj?si=UKcIC7eUiR_L_FnU" target="_blank" class="text-gray-400 hover:text-white transition duration-300"><i class="fab fa-youtube text-2xl"></i></a>
+                <a href="https://www.instagram.com/korbamennonite_1919?utm_source=qr&igsh=MXJ4ODh4cXVyM2tyZw== target="_blank" class="text-gray-400 hover:text-white transition duration-300"><i class="fab fa-instagram text-2xl"></i></a>
+            </div>
+            <p class="text-gray-500">&copy; 2025 Mennonite Church Korba. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            var mobileMenu = document.getElementById('mobile-menu');
+            if (mobileMenu.classList.contains('hidden')) {
+                mobileMenu.classList.remove('hidden');
+            } else {
+                mobileMenu.classList.add('hidden');
+            }
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+
